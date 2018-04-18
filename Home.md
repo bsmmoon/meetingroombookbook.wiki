@@ -1,6 +1,8 @@
 # MeetingRoomBookBook
 ## About
 This project was a submission to Sephora's internal hackathon.
+## App Link
+https://meetingroombookbook.herokuapp.com/
 ## How To
 ### Adding New Meeting Room
 1. Add new calendar from Meeting Room Book Book Google account's calendar
@@ -13,7 +15,5 @@ Run `myFunction` in `calendar.gs` script from Google App Script.
 Run `initCron` in `calendar.gs` script from Google App Script.
 ### Disabling Auto Update
 Run `removeCron` in `calendar.gs` script from Google App Script.
-## Links
-- App: https://meetingroombookbook.herokuapp.com/
-## Pages
+## Misc
 - [[Materials]]
